@@ -4,8 +4,8 @@
 
 ![Profile](https://cvpd.github.io/author/salah-eddine-bekhouche/avatar_hu18147773986853225446.png)
 
-**Senior AI Scientist and ML Systems Engineer, Helsinki, Finland**  
-*Generative AI, diffusion models, and large-scale ML systems*
+**Senior ML Systems Engineer and AI Scientist, Helsinki, Finland**  
+*Agentic LLM systems, LLM inference, GPU performance, and generative AI*
 
 [![Website](https://img.shields.io/badge/Website-007BFF?style=for-the-badge&logo=world&logoColor=white)](https://salah.bekhouche.com/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=IiMXAxUAAAAJ&hl=en)
@@ -20,12 +20,14 @@
 
 ## About me
 
-I am a Member of Technical Staff at QuTwo in Helsinki, working on AI and quantum computing systems. Before that, I spent three years as Senior Engineer at Huawei's European Research Institute, where I worked on diffusion-based generation of images, video, and LiDAR data on distributed GPU and NPU infrastructure.
+I am a Member of Technical Staff at QuTwo in Helsinki, working on AI and quantum computing systems. I lead a small engineering team, and I contribute to Lemonade, an open-source local LLM and generative AI server: LLM routing, MCP tool-call tests, telemetry, and video generation. Before that, I spent three years as Senior Engineer at Huawei's European Research Institute, where I worked on diffusion-based generation of images, video, and LiDAR data on distributed GPU and NPU infrastructure.
 
-I hold two PhDs: Computer Engineering (University of the Basque Country, 2025) and Signals and Communications (University of Biskra, 2017). My research covers generative models, medical image analysis, facial analysis, and Arabic NLP, with 69 publications.
+I hold two PhDs: Computer Engineering (University of the Basque Country, 2025) and Signals and Communications (University of Biskra, 2017). My research covers generative models, medical image analysis, facial analysis, and Arabic NLP, with 68 publications.
 
 ## News
 
+- **2026**: WasteBench, a cross-domain benchmark for waste detection, released on arXiv with code and dataset.
+- **2026**: Contributions to Lemonade (C++ router, MCP gateway tests, telemetry, video generation) and stable-diffusion.cpp.
 - **2026**: CrossLiDAR, controllable multi-sensor LiDAR sequence generation, accepted at WACV 2027.
 - **2026**: Winner of the QIAS 2026 shared task on Islamic inheritance reasoning (Arabic NLP).
 - **2026**: Second place in the Ambivalence/Hesitancy Recognition Challenge, CVPR 2026 Workshop, with an accepted workshop paper.
@@ -41,7 +43,7 @@ I hold two PhDs: Computer Engineering (University of the Basque Country, 2025) a
 
 | Period | Role | Organization |
 |---|---|---|
-| 2026 to present | Member of Technical Staff | QuTwo, Helsinki |
+| 2026 to present | Member of Technical Staff, Team Lead | QuTwo, Helsinki |
 | 2023 to 2026 | Senior Engineer | Huawei European Research Institute, Helsinki |
 | 2020 to 2023 | Senior Researcher, Computer Vision | TestHouse Enko (at Huawei), Helsinki |
 | 2019 to 2020 | Postdoctoral Researcher | UTBM, France |
