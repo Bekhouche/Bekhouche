@@ -72,6 +72,7 @@ At Huawei, I led the OCR project (2023), contributed to the video generation fou
 - A Global-Context Vision Transformer for Facial Age Estimation. *Cognitive Computation, 2026*.
 - Enhanced Arabic Text Retrieval with Attentive Relevance Scoring. *MLSP 2025*.
 - **RF-HiT**: Rectified Flow Hierarchical Transformer for General Medical Image Segmentation. *arXiv, 2026*.
+- **WasteBench**: A Cross-Domain Benchmark for Waste Detection Across Conveyor, Litter, Aerial and Water Domains. *arXiv, 2026*.
 
 The full list is on [Google Scholar](https://scholar.google.com/citations?user=IiMXAxUAAAAJ&hl=en).
 
@@ -82,12 +83,17 @@ The full list is on [Google Scholar](https://scholar.google.com/citations?user=I
 | SegDT | Diffusion transformer for medical image segmentation | [code](https://github.com/Bekhouche/SegDT) |
 | AffectFlow-DINO | Multi-task affect estimation with conditional rectified flow | [code](https://github.com/Bekhouche/AffectFlow-DINO), [model](https://huggingface.co/Bekhouche/AffectFlow-DINO) |
 | ConflictAwareAH | Multimodal fusion for ambivalence and hesitancy recognition | [code](https://github.com/Bekhouche/ConflictAwareAH), [model](https://huggingface.co/Bekhouche/ConflictAwareAH) |
-| VLM-PAR | Vision-language model for pedestrian attribute recognition | [code](https://github.com/Bekhouche/APR), [model](https://huggingface.co/Bekhouche/VLM-PAR) |
+| VLM-PAR | Vision-language model for pedestrian attribute recognition | [model](https://huggingface.co/Bekhouche/VLM-PAR) |
+| APR | Arabic text retrieval with attentive relevance scoring (MLSP 2025) | [code](https://github.com/Bekhouche/APR) |
+| WasteBench | Cross-domain benchmark for waste detection across conveyor, litter, aerial, and water domains | [code](https://github.com/Bekhouche/WasteBench), [dataset](https://huggingface.co/datasets/Bekhouche/WasteBench), [paper](https://arxiv.org/abs/2611.39536) |
 | MSDNN | Multi-stage deep neural networks for facial age estimation | [code](https://github.com/Bekhouche/MSDNN) |
 | Eye blink datasets | Epan-EyeBlink2 and HUST-LBEW, for eye blink detection | [Epan-EyeBlink2](https://huggingface.co/datasets/Bekhouche/Epan-EyeBlink2), [HUST-LBEW](https://huggingface.co/datasets/Bekhouche/HUST-LBEW) |
 | KinGaitWild | Kinship verification from gait | [code](https://github.com/Bekhouche/KinGaitWild) |
 | xpustat | Accelerator usage monitor, like gpustat for every vendor | [code](https://github.com/Bekhouche/xpustat) |
+| Lemonade (contributor) | Open-source local LLM and generative AI server: C++ router and routing policies, MCP gateway tests, telemetry, and video generation | [code](https://github.com/lemonade-sdk/lemonade), [my PRs](https://github.com/lemonade-sdk/lemonade/pulls?q=author%3ABekhouche) |
+| stable-diffusion.cpp (contributor) | Diffusion inference in C/C++: in-memory video decoding and video input for the server's video generation endpoint | [code](https://github.com/leejet/stable-diffusion.cpp), [my PRs](https://github.com/leejet/stable-diffusion.cpp/pulls?q=author%3ABekhouche) |
 | LemonMatrix | Benchmark for local AI servers on Lemonade, with validated results | [code](https://github.com/Bekhouche/LemonMatrix), [site](https://lemonmatrix.github.io) |
+| TysirAI (contributor) | One framework from research to deployment: uniform dataset loading, one evaluation protocol for models and VLMs, traceable results; 25 models on the STR Leaderboard | [org](https://github.com/tysirai), [code](https://github.com/tysirai/tysirai), [leaderboard](https://huggingface.co/spaces/tysirai/STR-Leaderboard) |
 | Scene text recognition | Models and benchmark datasets | [Hugging Face](https://huggingface.co/Bekhouche) |
 
 ## Patents
@@ -110,9 +116,9 @@ The full list is on [Google Scholar](https://scholar.google.com/citations?user=I
 
 | Citations | h-index | i10-index | Publications |
 |:---:|:---:|:---:|:---:|
-| 1,058 | 17 | 27 | 69 |
+| 1,105 | 17 | 28 | 68 |
 
-*Google Scholar, October 2026.*
+*Google Scholar, December 2026.*
 
 </div>
 
@@ -125,21 +131,56 @@ The full list is on [Google Scholar](https://scholar.google.com/citations?user=I
 
 ## Technical skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![JAX](https://img.shields.io/badge/JAX-A8B9CC?style=for-the-badge&logo=google&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Diffusers_%26_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<table align="center">
+  <tr>
+    <td align="center"><h4>Languages</h4></td>
+    <td align="center"><h4>ML & Generative AI</h4></td>
+    <td align="center"><h4>GPU & Inference</h4></td>
+    <td align="center"><h4>MLOps & HPC</h4></td>
+    <td align="center"><h4>Tools</h4></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=cs" alt="C#" title="C#" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=bash" alt="Bash" title="Bash" width="40" height="40"/>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" title="PyTorch" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow" title="TensorFlow" width="40" height="40"/>
+      <img src="https://skills-icons.vercel.app/api/icons?i=huggingface" alt="Hugging Face Diffusers and Transformers" title="Hugging Face Diffusers and Transformers" width="40" height="40"/>
+      <img src="https://skills-icons.vercel.app/api/icons?i=numpy" alt="NumPy" title="NumPy" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" title="scikit-learn" width="40" height="40"/>
+    </td>
+    <td align="center">
+      <img src="https://skills-icons.vercel.app/api/icons?i=nvidia" alt="NVIDIA CUDA" title="NVIDIA CUDA" width="40" height="40"/>
+      <img src="assets/amd.svg" alt="AMD ROCm" title="AMD ROCm" width="40" height="40"/>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" title="Kubernetes" width="40" height="40"/>
+      <img src="https://skills-icons.vercel.app/api/icons?i=slurm" alt="Slurm" title="Slurm" width="40" height="40"/>
+      <img src="https://skills-icons.vercel.app/api/icons?i=mlflow" alt="MLflow" title="MLflow" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" title="GitHub Actions" width="40" height="40"/>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="40" height="40"/>
+      <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40"/>
+    </td>
+  </tr>
+</table>
 
-- **Distributed training**: DDP, FSDP, multi-node training on GPU and Huawei Ascend NPU.
-- **Generative AI**: diffusion transformers, VAEs, schedulers, rectified flow, Lightning, Accelerate.
+- **Agentic AI & LLMs**: agentic workflows, tool use via MCP, LLM routing, RAG, evaluation.
+- **Post-training**: SFT, reinforcement learning, distillation, LoRA and PEFT, INT4 quantization.
+- **Inference & serving**: vLLM, Lemonade, stable-diffusion.cpp, OpenAI-compatible APIs, batching, latency tuning.
+- **GPU & kernels**: ROCm/HIP, CUDA, Huawei Ascend; Triton and HIP kernel tuning, numerical validation.
+- **Performance & scale**: PyTorch Profiler, ROCm and Nsight profiling, mixed precision, DDP, FSDP, multi-node GPU/NPU.
+- **Generative AI**: diffusion transformers, VAEs, schedulers, rectified flow, JAX, Lightning, Accelerate.
+- **HPC & MLOps**: Slurm, Kubernetes, Kubeflow, Argo, MLflow, Docker, CI/CD, GitOps, telemetry.
 
 ## Contact
 
@@ -151,8 +192,7 @@ The full list is on [Google Scholar](https://scholar.google.com/citations?user=I
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bekhouche&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bekhouche&layout=compact&langs_count=8&theme=radical)
+<img src="metrics.svg" alt="GitHub statistics and top languages"/>
 
 *"Seek knowledge from the cradle to the grave."*
 
